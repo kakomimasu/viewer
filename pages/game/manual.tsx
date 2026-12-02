@@ -426,7 +426,7 @@ const Page: NextPage = () => {
     });
     apiClient
       .setAction(game.id, { actions }, { authMethods: { PIC: matchRes.pic } })
-      .catch((e) => {});
+      .catch(() => {});
   }, [controllerList, game, matchRes, axisList]);
 
   useEffect(() => {
@@ -463,7 +463,7 @@ const Page: NextPage = () => {
         matchRes = await apiClient.joinFreeMatch(req);
       }
       setMatchRes(matchRes);
-    } catch (e) {}
+    } catch {}
   }, [matchType, setMatchRes]);
 
   const changeAgentController = useCallback(

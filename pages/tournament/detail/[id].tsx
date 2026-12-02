@@ -247,7 +247,7 @@ const Page: NextPage<{
                         try {
                           const req = await apiClient.getUsers(value);
                           setAddUserList(req);
-                        } catch (e) {}
+                        } catch {}
                       }}
                       placeholder="id or name"
                       helperText={addUserHelperText}
@@ -267,7 +267,7 @@ const Page: NextPage<{
                       );
                       console.log(req);
                       router.reload();
-                    } catch (e) {}
+                    } catch {}
                   }}
                   disabled={!addUser || Boolean(addUserHelperText)}
                 >
@@ -398,7 +398,7 @@ Page.getInitialProps = async (ctx) => {
   try {
     const res = await apiClient.getTournament(id);
     tournament = res;
-  } catch (e) {}
+  } catch {}
   const games: Game[] = [];
   const users: (User | undefined)[] = [];
   if (tournament) {
@@ -406,13 +406,13 @@ Page.getInitialProps = async (ctx) => {
       try {
         const res = await apiClient.getMatch(gameId);
         games.push(res);
-      } catch (e) {}
+      } catch {}
     }
     for await (const userId of tournament.users) {
       try {
         const res = await apiClient.getUser(userId);
         users.push(res);
-      } catch (e) {
+      } catch {
         users.push(undefined);
       }
     }

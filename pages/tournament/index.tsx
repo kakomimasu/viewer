@@ -20,7 +20,7 @@ export default function Index() {
     try {
       const res = await apiClient.getTournaments();
       setTournaments(res);
-    } catch (e) {}
+    } catch {}
   };
 
   useEffect(() => {

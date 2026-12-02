@@ -61,7 +61,7 @@ const UserDeleteButton = ({ user }: { user: AuthedUser }) => {
       );
       setDialogOpen(false);
       window.location.href = "/";
-    } catch (e) {}
+    } catch {}
   };
 
   return (
@@ -103,7 +103,7 @@ const UserBearerTokenArea = ({ user }: { user: AuthedUser }) => {
       });
       setUser(res);
       setDialogOpen(false);
-    } catch (e) {}
+    } catch {}
   };
 
   return (
@@ -170,7 +170,7 @@ const Detail: NextPage = () => {
         try {
           const res = await apiClient.getMatch(gameId);
           games.push(res);
-        } catch (e) {}
+        } catch {}
       }
     }
     setGames(games);
@@ -227,7 +227,7 @@ const Detail: NextPage = () => {
         const res = await apiClient.getUser(id);
         const user = res;
         setUser(user);
-      } catch (e) {
+      } catch {
         setUser(null);
       }
     }

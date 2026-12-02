@@ -1,6 +1,5 @@
 import React, { useCallback, useContext, useState, useEffect } from "react";
 import Image from "next/image";
-import { useRouter } from "next/router";
 import AppBar from "@mui/material/AppBar";
 import Avatar from "@mui/material/Avatar";
 import Button from "@mui/material/Button";

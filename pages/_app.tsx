@@ -26,10 +26,9 @@ function MyApp({ Component, pageProps, ...otherProps }: AppProps) {
     apiCheck();
     async function apiCheck() {
       try {
-        const res = await fetch(`${host}version`);
-        // console.log("apiCheck", res, await res.text());
+        await fetch(`${host}version`);
         setApiFailBar(false);
-      } catch (e) {
+      } catch {
         //console.log(e);
         setApiFailBar(true);
       }
