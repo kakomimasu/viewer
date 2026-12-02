@@ -10,12 +10,6 @@ const config = [
     rules: {
       "react-hooks/set-state-in-effect": "warn",
       "react-hooks/preserve-manual-memoization": "warn",
-      // '@typescript-eslint/triple-slash-reference': 'warn',
-      // '@typescript-eslint/no-empty-object-type': 'warn',
-      // '@typescript-eslint/no-explicit-any': 'warn',
-      // '@typescript-eslint/no-empty-object-type': 'warn',
-      // 'prefer-const': 'warn',
-      // 'import/no-anonymous-default-export': 'off',
     },
   },
 ];
