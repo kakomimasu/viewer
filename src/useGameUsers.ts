@@ -13,7 +13,7 @@ export const useGameUsers = (inPlayerIds: string[]) => {
         try {
           const res = await apiClient.getUser(playerId);
           addUsers.set(playerId, res);
-        } catch (e) {
+        } catch {
           addUsers.set(playerId, null);
         }
       }

@@ -1,4 +1,4 @@
-import React, { useEffect, useState } from "react";
+import React, { useState } from "react";
 import { GetStaticProps, InferGetStaticPropsType } from "next";
 import { styled } from "@mui/material/styles";
 import { TextField, Box, MenuItem } from "@mui/material";

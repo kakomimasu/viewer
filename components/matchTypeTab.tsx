@@ -38,7 +38,7 @@ export const Component: React.FC<{
     "matchTypeTab:aiName",
     aiList[0].name,
   );
-  const [boardName, setBoardName] = useStateWithStorage<string | undefined>(
+  const [boardName] = useStateWithStorage<string | undefined>(
     "matchTypeTab:boardName",
     undefined,
   );

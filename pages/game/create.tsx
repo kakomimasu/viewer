@@ -82,7 +82,7 @@ const Page = ({ boards }: InferGetStaticPropsType<typeof getStaticProps>) => {
       } else {
         setGame(res);
       }
-    } catch (e) {}
+    } catch {}
   };
 
   const submitPersonal = async () => {
@@ -99,7 +99,7 @@ const Page = ({ boards }: InferGetStaticPropsType<typeof getStaticProps>) => {
       });
       console.log(res);
       setGame(res);
-    } catch (e) {}
+    } catch {}
   };
 
   // 参加ユーザのHeplerTextを更新
@@ -133,7 +133,7 @@ const Page = ({ boards }: InferGetStaticPropsType<typeof getStaticProps>) => {
     try {
       const req = await apiClient.getUsers(value);
       q = req.map((user) => user.name);
-    } catch (e) {}
+    } catch {}
     setAddUserInput({ value, q });
   };
 

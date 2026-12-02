@@ -60,7 +60,7 @@ export default function Create() {
       const req = await apiClient.createTournament(data);
       setTournament(req);
       console.log(req);
-    } catch (e) {}
+    } catch {}
   };
 
   const addHandleChange = async (
@@ -72,7 +72,7 @@ export default function Create() {
     try {
       const req = await apiClient.getUsers(value);
       q = req;
-    } catch (e) {}
+    } catch {}
     //console.log(req);
     //if (req.errorCode) req = [];
     setAddUserInput({ value, helperText: "", q });

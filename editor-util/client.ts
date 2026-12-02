@@ -174,7 +174,7 @@ async function matching() {
     try {
       const gameRes = await apiClient.getMatch(__match.gameId);
       __game = gameRes;
-    } catch (e) {
+    } catch {
       throw Error("Get Match Error");
     }
     await sleep(100);
@@ -192,7 +192,7 @@ async function matching() {
         const actions = ((await func.turn(__game as Game)) ??
           []) as SetActionRequest["actions"];
 
-        const actionRes = await apiClient.setAction(
+        await apiClient.setAction(
           __match.gameId,
           { actions },
           { authMethods: { PIC: __match.pic } },
