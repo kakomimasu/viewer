@@ -23,7 +23,7 @@
     "@mui/material": "^9.2.0",
     "@mui/material-nextjs": "^9.6.0",
     "console-feed": "^3.8.0",
-    "dayjs": "^1.11.21",
+    "dayjs": "^1.11.23",
     "event-source-polyfill": "^1.0.31",
     "next": "^16.4.6",
     "react": "19.3.1",
